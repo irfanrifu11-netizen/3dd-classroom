@@ -1,0 +1,1 @@
+{"name":"3d-classroom","private":true,"version":"1.0.0","scripts":{"dev":"npx --yes serve -l 5173 ."}}
